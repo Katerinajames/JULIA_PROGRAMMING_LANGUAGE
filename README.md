@@ -43,5 +43,12 @@ A simple example of a `while` loop in the Julia programming language.
 ## Description
 The code initializes the variable `i` to 0 and increments it by 1 in each iteration, printing its value, until it reaches 10.
 
+# Grade Checker (if_structure.jl)
 
+A simple Julia program that checks if the grade is equal to 20 and prints a success message.
+
+## Description
+
+The program sets a variable `grade` to the value 20 and checks whether it is exactly equal to 20.  
+If the condition is true, it prints the message `"Success"`.
 
