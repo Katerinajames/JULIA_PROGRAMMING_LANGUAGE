@@ -26,3 +26,11 @@ The program performs the following calculations and prints the results:
 - Subtraction: `4 - 2`
 - Multiplication: `4 * 3`
 - Division: `6 / 3`
+
+# Simple For Loop in Julia(for_loop.jl)
+
+A basic Julia example that demonstrates how to use a `for` loop to print numbers from 0 to 10.
+
+## Description
+
+The program uses a `for` loop to iterate from 0 to 10 (inclusive) and prints each number followed by a space.
