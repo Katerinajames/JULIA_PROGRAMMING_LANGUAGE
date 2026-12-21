@@ -1,4 +1,4 @@
-# Function Call Demo
+# Function Call Demo (function.jl)
 
 A simple Julia project that demonstrates how to define and call a function.
 
