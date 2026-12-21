@@ -34,3 +34,14 @@ A basic Julia example that demonstrates how to use a `for` loop to print numbers
 ## Description
 
 The program uses a `for` loop to iterate from 0 to 10 (inclusive) and prints each number followed by a space.
+
+
+# Simple While Loop in Julia ( while_loop.jl)
+
+A simple example of a `while` loop in the Julia programming language.
+
+## Description
+The code initializes the variable `i` to 0 and increments it by 1 in each iteration, printing its value, until it reaches 10.
+
+
+
