@@ -86,5 +86,17 @@ The function `test_function` takes two required positional arguments (`x` and `y
 - If `z == 0`, it returns the sum and the product of `x` and `y`.
 - If `z ≠ 0`, it returns the product of `x`, `y`, and `z`, and the sum of `x`, `y`, and `z`.
 
+# Julia Channel Example (simple_channel.jl)
+
+Simple example demonstrating the use of a buffered `Channel` in Julia.
+
+## Description
+
+This script shows how to:
+- Create a buffered channel
+- Put values into the channel
+- Take a value from the channel
+- Close the channel
+- Iterate over the remaining values in the channel after it has been closed
 
 
