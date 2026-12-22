@@ -75,7 +75,16 @@ Simple Julia example that halves every element of an integer array **in-place**.
 This script defines a mutating function `half_each_array_val!` that divides each element of a `Vector{Int64}` by 2 using integer division (`÷`). The original array is modified directly.
 
 
+# Test Function with Keyword Argument(optional_parameters.jl)
 
+Simple Julia example demonstrating a function with positional and keyword arguments, as well as multiple return values.
+
+## Description
+
+The function `test_function` takes two required positional arguments (`x` and `y`) and one optional keyword argument (`z` with default value `0`).
+
+- If `z == 0`, it returns the sum and the product of `x` and `y`.
+- If `z ≠ 0`, it returns the product of `x`, `y`, and `z`, and the sum of `x`, `y`, and `z`.
 
 
 
