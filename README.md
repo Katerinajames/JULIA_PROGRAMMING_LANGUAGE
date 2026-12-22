@@ -99,4 +99,10 @@ This script shows how to:
 - Close the channel
 - Iterate over the remaining values in the channel after it has been closed
 
+# Simple Function Example in Julia (singe_dispatch.jl)
 
+A basic example of defining and calling a mathematical function in Julia.
+
+## Description
+
+This script defines a simple function `f(x) = x² + 1` and evaluates it with both an integer and a floating-point number.
