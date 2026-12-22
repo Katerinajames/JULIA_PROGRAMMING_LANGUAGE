@@ -66,7 +66,13 @@ This script shows how to:
 - Print the array after each operation
 
 
+# Half Each Array Value (In-Place)  (mutating_functions.jl)
 
+Simple Julia example that halves every element of an integer array **in-place**.
+
+## Description
+
+This script defines a mutating function `half_each_array_val!` that divides each element of a `Vector{Int64}` by 2 using integer division (`÷`). The original array is modified directly.
 
 
 
