@@ -106,3 +106,23 @@ A basic example of defining and calling a mathematical function in Julia.
 ## Description
 
 This script defines a simple function `f(x) = x² + 1` and evaluates it with both an integer and a floating-point number.
+
+
+# Recursive Sum Calculation in Julia  (timemacro.jl)
+
+A simple example of a recursive function that calculates the sum of integers from 1 to `n`.
+
+## Description
+
+The function `calculate_sum(n)` computes the sum `1 + 2 + ... + n` using recursion:
+
+- Base case: If `n == 0`, it returns `0`.
+- Recursive case: Returns `n + calculate_sum(n-1)`.
+
+The script also uses the `@time` macro to measure the execution time of the function.
+
+
+
+
+
+
