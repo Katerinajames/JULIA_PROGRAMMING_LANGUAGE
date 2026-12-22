@@ -52,3 +52,24 @@ A simple Julia program that checks if the grade is equal to 20 and prints a succ
 The program sets a variable `grade` to the value 20 and checks whether it is exactly equal to 20.  
 If the condition is true, it prints the message `"Success"`.
 
+
+# Julia Array Operations Example(array_new.jl)
+
+Simple Julia script demonstrating basic array manipulation using `push!` and `pop!`.
+
+## Description
+
+This script shows how to:
+- Create an array
+- Add an element to the end of the array (`push!`)
+- Remove the last element from the array (`pop!`)
+- Print the array after each operation
+
+
+
+
+
+
+
+
+
